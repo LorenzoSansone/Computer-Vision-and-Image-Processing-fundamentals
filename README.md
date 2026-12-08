@@ -59,6 +59,7 @@ This repository is intended for educational purposes and personal exploration of
 
 - *Computer Vision: Algorithms and Applications 2nd Edition (Richard Szeliski)*
 - *Digital Image Processing (Gonzales, Woods)*
+- *Google Python Style Guide – Comments and Docstrings* - https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings
 - *OpenCV documentation* - https://docs.opencv.org/4.x/
 - *Matplotlib documentation* - https://matplotlib.org/stable/api/index
 
